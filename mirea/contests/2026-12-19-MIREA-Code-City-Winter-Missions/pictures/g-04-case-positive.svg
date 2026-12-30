@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="490" viewBox="0 0 1080 490" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#222">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+    <g id="ring">
+      <path d="M -106.2 -28.5 A 110 110 0 0 1 106.2 -28.5" fill="none" stroke="#b5b5b5" stroke-width="3" stroke-dasharray="6 5"/>
+      <path d="M 106.2 -28.5 A 110 110 0 1 1 -106.2 -28.5" fill="none" stroke="#2b6cb0" stroke-width="6" stroke-linecap="round"/>
+      <g fill="#9aa0a6">
+        <circle cx="0" cy="-110" r="2.5"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(15)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(30)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(45)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(60)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(75)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(90)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(105)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(120)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(135)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(150)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(165)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(180)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(195)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(210)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(225)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(240)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(255)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(270)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(285)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(300)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(315)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(330)"/>
+        <circle cx="0" cy="-110" r="2.5" transform="rotate(345)"/>
+      </g>
+      <text x="0" y="-122" text-anchor="middle" font-weight="bold">0</text>
+      <circle cx="0" cy="110" r="9" fill="#2f9e44"/>
+      <text x="0" y="110" dy="0.35em" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="bold">?</text>
+      <text x="0" y="140" text-anchor="middle" font-weight="bold">n/2</text>
+    </g>
+  </defs>
+  <rect width="1080" height="490" fill="#ffffff"/>
+  <line x1="360" y1="15" x2="360" y2="445" stroke="#dddddd" stroke-width="1.5"/>
+  <line x1="720" y1="15" x2="720" y2="445" stroke="#dddddd" stroke-width="1.5"/>
+  <text x="180" y="36" text-anchor="middle" font-size="16" font-weight="bold">(а) «? d₀» вернул 0</text>
+  <text x="180" y="58" text-anchor="middle" font-size="14" fill="#555">загадана d₀, общий случай</text>
+  <g transform="translate(180,225)">
+    <use xlink:href="#ring"/>
+    <circle cx="106.2" cy="-28.5" r="8" fill="#d62828"/>
+    <text x="119" y="-18" font-weight="bold">d₀</text>
+    <circle cx="-106.2" cy="-28.5" r="4" fill="#222"/>
+    <text x="-119" y="-18" text-anchor="end" font-weight="bold">n − d₀</text>
+    <circle cx="77.8" cy="77.8" r="8" fill="#ffffff" stroke="#e8590c" stroke-width="2.5" stroke-dasharray="3 2"/>
+    <text x="91" y="100" font-weight="bold">n/2 − d₂</text>
+    <circle cx="-77.8" cy="77.8" r="8" fill="#ffffff" stroke="#e8590c" stroke-width="2.5" stroke-dasharray="3 2"/>
+    <text x="-91" y="100" text-anchor="end" font-weight="bold">n/2 + d₂</text>
+  </g>
+  <text x="180" y="392" text-anchor="middle" font-size="14" fill="#444">оба кандидата строго внутри дуги,</text>
+  <text x="180" y="414" text-anchor="middle" font-size="14" fill="#444">4-й запрос «? n/2 − d₂»</text>
+  <text x="180" y="436" text-anchor="middle" font-size="14" fill="#444">выбирает одного из них</text>
+  <text x="540" y="36" text-anchor="middle" font-size="16" font-weight="bold">(б) «? d₀» вернул 0</text>
+  <text x="540" y="58" text-anchor="middle" font-size="14" fill="#555">особый случай: d₂ = n/2 − d₀</text>
+  <g transform="translate(540,225)">
+    <use xlink:href="#ring"/>
+    <path d="M 4.6 87.9 A 88 88 0 0 0 86.1 -18.3" fill="none" stroke="#555" stroke-width="1.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <path d="M -4.6 87.9 A 88 88 0 0 1 -86.1 -18.3" fill="none" stroke="#555" stroke-width="1.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <text x="56" y="44" text-anchor="middle" fill="#555">d₂</text>
+    <text x="-56" y="44" text-anchor="middle" fill="#555">d₂</text>
+    <circle cx="106.2" cy="-28.5" r="8" fill="#d62828"/>
+    <circle cx="106.2" cy="-28.5" r="14" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-dasharray="3 2"/>
+    <text x="123" y="-34" font-weight="bold">d₀ =</text>
+    <text x="123" y="-16" font-weight="bold">n/2 − d₂</text>
+    <circle cx="-106.2" cy="-28.5" r="8" fill="#d62828"/>
+    <text x="-119" y="-18" text-anchor="end" font-weight="bold">n − d₀</text>
+  </g>
+  <text x="540" y="392" text-anchor="middle" font-size="14" fill="#444">кандидат n/2 − d₂ совпал с d₀,</text>
+  <text x="540" y="414" text-anchor="middle" font-size="14" fill="#444">значит, вторая — n − d₀ = n/2 + d₂,</text>
+  <text x="540" y="436" text-anchor="middle" font-size="14" fill="#444">и 4-й запрос не нужен</text>
+  <text x="900" y="36" text-anchor="middle" font-size="16" font-weight="bold">(в) «? d₀» вернул не 0</text>
+  <text x="900" y="58" text-anchor="middle" font-size="14" fill="#555">значит, загадана n − d₀</text>
+  <g transform="translate(900,225)">
+    <use xlink:href="#ring"/>
+    <circle cx="106.2" cy="-28.5" r="8" fill="#ffffff" stroke="#999" stroke-width="2"/>
+    <path d="M 100.5 -34.2 L 111.9 -22.8 M 111.9 -34.2 L 100.5 -22.8" stroke="#999" stroke-width="2"/>
+    <text x="119" y="-18" font-weight="bold" fill="#999">d₀</text>
+    <circle cx="-106.2" cy="-28.5" r="8" fill="#d62828"/>
+    <text x="-119" y="-18" text-anchor="end" font-weight="bold">n − d₀</text>
+    <circle cx="77.8" cy="77.8" r="8" fill="#ffffff" stroke="#e8590c" stroke-width="2.5" stroke-dasharray="3 2"/>
+    <text x="91" y="100" font-weight="bold">n/2 − d₂</text>
+    <circle cx="-77.8" cy="77.8" r="8" fill="#ffffff" stroke="#e8590c" stroke-width="2.5" stroke-dasharray="3 2"/>
+    <text x="-91" y="100" text-anchor="end" font-weight="bold">n/2 + d₂</text>
+  </g>
+  <text x="900" y="392" text-anchor="middle" font-size="14" fill="#444">вторая станция строго внутри дуги,</text>
+  <text x="900" y="414" text-anchor="middle" font-size="14" fill="#444">кандидаты не совпадают с n − d₀,</text>
+  <text x="900" y="436" text-anchor="middle" font-size="14" fill="#444">4-й запрос «? n/2 − d₂»</text>
+  <circle cx="290" cy="470" r="7" fill="#d62828"/>
+  <text x="303" y="475" font-size="14">загаданная станция</text>
+  <circle cx="460" cy="470" r="7" fill="#ffffff" stroke="#e8590c" stroke-width="2.5" stroke-dasharray="3 2"/>
+  <text x="473" y="475" font-size="14">кандидат</text>
+  <circle cx="570" cy="470" r="7" fill="#2f9e44"/>
+  <text x="583" y="475" font-size="14">запрос в n/2</text>
+  <circle cx="710" cy="470" r="7" fill="#ffffff" stroke="#999" stroke-width="2"/>
+  <path d="M 705 465 L 715 475 M 715 465 L 705 475" stroke="#999" stroke-width="2"/>
+  <text x="723" y="475" font-size="14">не загадана</text>
+</svg>
