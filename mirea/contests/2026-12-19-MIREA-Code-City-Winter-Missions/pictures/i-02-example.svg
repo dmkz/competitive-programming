@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="480" viewBox="0 0 820 480" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#222">
+  <rect width="820" height="480" fill="#ffffff"/>
+  <text x="410" y="32" text-anchor="middle" font-size="19" font-weight="bold">Пример: k = 3, порядок активаций 1, 2, 3, 4, 5</text>
+  <g stroke="#adb5bd" stroke-width="2.5">
+    <line x1="170" y1="90" x2="170" y2="180"/>
+    <line x1="170" y1="180" x2="90" y2="280"/>
+    <line x1="170" y1="180" x2="250" y2="280"/>
+    <line x1="250" y1="280" x2="250" y2="370"/>
+  </g>
+  <g font-size="15" font-weight="bold" fill="#2f9e44">
+    <text x="182" y="140">w = 1</text>
+    <text x="70" y="228">w = 2</text>
+    <text x="218" y="228">w = 3 ≡ 0</text>
+    <text x="262" y="330">w = 1</text>
+  </g>
+  <g fill="#d62828">
+    <circle cx="170" cy="90" r="16"/>
+    <circle cx="170" cy="180" r="16"/>
+    <circle cx="90" cy="280" r="16"/>
+    <circle cx="250" cy="280" r="16"/>
+    <circle cx="250" cy="370" r="16"/>
+  </g>
+  <g text-anchor="middle" fill="#ffffff" font-weight="bold">
+    <text x="170" y="90" dy="0.35em">1</text>
+    <text x="170" y="180" dy="0.35em">2</text>
+    <text x="90" y="280" dy="0.35em">3</text>
+    <text x="250" y="280" dy="0.35em">4</text>
+    <text x="250" y="370" dy="0.35em">5</text>
+  </g>
+  <g fill="#fff4e6">
+    <rect x="370" y="102" width="430" height="28"/>
+    <rect x="370" y="162" width="430" height="28"/>
+    <rect x="370" y="222" width="430" height="28"/>
+    <rect x="370" y="312" width="430" height="28"/>
+    <rect x="370" y="372" width="430" height="28"/>
+  </g>
+  <g font-size="15" font-weight="bold" fill="#444">
+    <text x="380" y="88">событие</text>
+    <text x="620" y="88" text-anchor="middle">c[0], c[1], c[2]</text>
+    <text x="760" y="88" text-anchor="middle">ответ</text>
+  </g>
+  <line x1="370" y1="96" x2="800" y2="96" stroke="#868e96" stroke-width="1.5"/>
+  <g font-size="15">
+    <text x="380" y="121">активирована 1</text>
+    <text x="380" y="151" fill="#2b6cb0">спуск 1 → 2, сдвиг на 1</text>
+    <text x="380" y="181">активирована 2</text>
+    <text x="380" y="211" fill="#2b6cb0">спуск 2 → 3, сдвиг на 2</text>
+    <text x="380" y="241">активирована 3</text>
+    <text x="380" y="271" fill="#2b6cb0">возврат 3 → 2</text>
+    <text x="380" y="301" fill="#2b6cb0">спуск 2 → 4, сдвиг на 0</text>
+    <text x="380" y="331">активирована 4</text>
+    <text x="380" y="361" fill="#2b6cb0">спуск 4 → 5, сдвиг на 1</text>
+    <text x="380" y="391">активирована 5</text>
+  </g>
+  <g font-size="15" text-anchor="middle">
+    <text x="620" y="121">1, 0, 0</text>
+    <text x="620" y="151">0, 0, 1</text>
+    <text x="620" y="181">1, 0, 1</text>
+    <text x="620" y="211">1, 1, 0</text>
+    <text x="620" y="241">2, 1, 0</text>
+    <text x="620" y="271">1, 1, 1</text>
+    <text x="620" y="301">1, 1, 1</text>
+    <text x="620" y="331">2, 1, 1</text>
+    <text x="620" y="361">1, 1, 2</text>
+    <text x="620" y="391">2, 1, 2</text>
+  </g>
+  <g font-size="16" font-weight="bold" text-anchor="middle" fill="#d62828">
+    <text x="760" y="121">1</text>
+    <text x="760" y="181">1</text>
+    <text x="760" y="241">2</text>
+    <text x="760" y="331">2</text>
+    <text x="760" y="391">2</text>
+  </g>
+  <text x="410" y="440" text-anchor="middle" font-size="15" fill="#444">c[d] — число активных вершин, расстоянию от которых до текущей вершины</text>
+  <text x="410" y="462" text-anchor="middle" font-size="15" fill="#444">не хватает d до кратного 3; после активации ответ равен c[0]</text>
+</svg>

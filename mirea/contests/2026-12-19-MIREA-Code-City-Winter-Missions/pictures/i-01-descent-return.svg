@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#222">
+  <rect width="1000" height="540" fill="#ffffff"/>
+  <text x="500" y="32" text-anchor="middle" font-size="19" font-weight="bold">Как меняются расстояния при спуске в поддерево и возврате из него</text>
+  <line x1="500" y1="50" x2="500" y2="480" stroke="#dddddd" stroke-width="1.5"/>
+  <text x="250" y="66" text-anchor="middle" font-size="17" font-weight="bold">(а) спуск u → v по ребру веса w</text>
+  <g>
+    <polygon points="310,285 250,385 370,385" fill="#f1f3f5" stroke="#9aa0a6" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="200" y="352" text-anchor="middle" font-size="14" fill="#666">поддерево v:</text>
+    <text x="200" y="370" text-anchor="middle" font-size="14" fill="#666">ещё не активно</text>
+    <g stroke="#adb5bd" stroke-width="2.5">
+      <line x1="250" y1="105" x2="130" y2="180"/>
+      <line x1="130" y1="180" x2="90" y2="260"/>
+      <line x1="130" y1="180" x2="170" y2="260"/>
+      <line x1="250" y1="105" x2="350" y2="180"/>
+      <line x1="350" y1="180" x2="310" y2="270"/>
+      <line x1="350" y1="180" x2="410" y2="270"/>
+    </g>
+    <polyline points="90,260 130,180 250,105 350,180 310,270" fill="none" stroke="#2f9e44" stroke-width="6" stroke-opacity="0.55" stroke-linejoin="round"/>
+    <text x="308" y="230" font-size="16" font-weight="bold" fill="#2f9e44">w</text>
+    <circle cx="250" cy="105" r="13" fill="#d62828"/>
+    <circle cx="130" cy="180" r="13" fill="#d62828"/>
+    <circle cx="90" cy="260" r="13" fill="#d62828"/>
+    <circle cx="170" cy="260" r="13" fill="#d62828"/>
+    <circle cx="350" cy="180" r="13" fill="#d62828"/>
+    <circle cx="410" cy="270" r="13" fill="#adb5bd"/>
+    <circle cx="310" cy="270" r="13" fill="#adb5bd"/>
+    <circle cx="310" cy="270" r="19" fill="none" stroke="#2b6cb0" stroke-width="3"/>
+    <text x="90" y="260" dy="0.35em" text-anchor="middle" fill="#ffffff" font-weight="bold">x</text>
+    <text x="350" y="180" dy="0.35em" text-anchor="middle" fill="#ffffff" font-weight="bold">u</text>
+    <text x="310" y="270" dy="0.35em" text-anchor="middle" fill="#ffffff" font-weight="bold">v</text>
+    <text x="436" y="200" font-size="14" fill="#2b6cb0" text-anchor="middle">новая</text>
+    <text x="436" y="217" font-size="14" fill="#2b6cb0" text-anchor="middle">текущая v</text>
+  </g>
+  <text x="250" y="420" text-anchor="middle" font-size="15">Все активные вершины лежат вне поддерева v,</text>
+  <text x="250" y="442" text-anchor="middle" font-size="15">путь от каждой из них к v проходит через u:</text>
+  <text x="250" y="468" text-anchor="middle" font-size="16" font-weight="bold">dist(x, v) = dist(x, u) + w</text>
+  <text x="750" y="66" text-anchor="middle" font-size="17" font-weight="bold">(б) возврат v → u</text>
+  <g transform="translate(500,0)">
+    <polygon points="310,285 250,385 370,385" fill="#ffe3e3" stroke="#d62828" stroke-width="2"/>
+    <text x="200" y="330" text-anchor="middle" font-size="14" fill="#a61e1e">поддерево v:</text>
+    <text x="200" y="348" text-anchor="middle" font-size="14" fill="#a61e1e">теперь активно</text>
+    <g stroke="#adb5bd" stroke-width="2.5">
+      <line x1="250" y1="105" x2="130" y2="180"/>
+      <line x1="130" y1="180" x2="90" y2="260"/>
+      <line x1="130" y1="180" x2="170" y2="260"/>
+      <line x1="250" y1="105" x2="350" y2="180"/>
+      <line x1="350" y1="180" x2="310" y2="270"/>
+      <line x1="350" y1="180" x2="410" y2="270"/>
+    </g>
+    <polyline points="335,370 310,270 350,180" fill="none" stroke="#2f9e44" stroke-width="6" stroke-opacity="0.55" stroke-linejoin="round"/>
+    <text x="318" y="230" font-size="16" font-weight="bold" fill="#2f9e44">w</text>
+    <circle cx="250" cy="105" r="13" fill="#d62828"/>
+    <circle cx="130" cy="180" r="13" fill="#d62828"/>
+    <circle cx="90" cy="260" r="13" fill="#d62828"/>
+    <circle cx="170" cy="260" r="13" fill="#d62828"/>
+    <circle cx="350" cy="180" r="13" fill="#d62828"/>
+    <circle cx="350" cy="180" r="19" fill="none" stroke="#2b6cb0" stroke-width="3"/>
+    <circle cx="410" cy="270" r="13" fill="#adb5bd"/>
+    <circle cx="310" cy="270" r="13" fill="#d62828"/>
+    <circle cx="335" cy="370" r="10" fill="#d62828"/>
+    <text x="350" y="180" dy="0.35em" text-anchor="middle" fill="#ffffff" font-weight="bold">u</text>
+    <text x="310" y="270" dy="0.35em" text-anchor="middle" fill="#ffffff" font-weight="bold">v</text>
+    <text x="335" y="370" dy="0.35em" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">y</text>
+    <text x="410" y="150" font-size="14" fill="#2b6cb0" text-anchor="middle">снова</text>
+    <text x="410" y="167" font-size="14" fill="#2b6cb0" text-anchor="middle">текущая u</text>
+  </g>
+  <text x="750" y="420" text-anchor="middle" font-size="15">Путь от вершин поддерева к u проходит через v:</text>
+  <text x="750" y="446" text-anchor="middle" font-size="16" font-weight="bold">dist(y, u) = dist(y, v) + w</text>
+  <text x="750" y="470" text-anchor="middle" font-size="15">остальные вершины — из массива, сохранённого до спуска</text>
+  <circle cx="200" cy="510" r="9" fill="#d62828"/>
+  <text x="216" y="515" font-size="15">активная вершина</text>
+  <circle cx="380" cy="510" r="9" fill="#adb5bd"/>
+  <text x="396" y="515" font-size="15">неактивная</text>
+  <circle cx="530" cy="510" r="12" fill="#ffffff" stroke="#2b6cb0" stroke-width="3"/>
+  <text x="550" y="515" font-size="15">текущая вершина</text>
+  <line x1="700" y1="510" x2="735" y2="510" stroke="#2f9e44" stroke-width="6" stroke-opacity="0.55"/>
+  <text x="745" y="515" font-size="15">путь</text>
+</svg>
